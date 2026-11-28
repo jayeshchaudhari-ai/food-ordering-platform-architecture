@@ -135,19 +135,6 @@ The API uses Mongoose models in `Food-App-Api-main/src/models/`.
 |---|---|
 | Room guests | `POST /api/room-guests/check-in`, `PUT /api/room-guests/check-out/:id`, `GET /api/room-guests/active`, `POST /api/room-guests/validate` |
 
-## Interface Gallery
-
-Replace the existing/placeholder media below with production screenshots or short GIF demonstrations. Captured media should show a logged-in state, representative data, and an order-flow step.
-
-Recommended media paths:
-
-- `docs/screenshots/customer-web.png` or `docs/screenshots/customer-web.gif`
-- `docs/screenshots/customer-mobile.png` or `docs/screenshots/customer-mobile.gif`
-- `docs/screenshots/rider-mobile.png` or `docs/screenshots/rider-mobile.gif`
-- `docs/screenshots/restaurant-admin.png` or `docs/screenshots/restaurant-admin.gif`
-
-## Local Development
-
 ### Requirements
 
 - Node.js 20.x
