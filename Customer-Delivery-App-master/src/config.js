@@ -1,16 +1,16 @@
 // TOGGLE THIS VARIABLE TO SWITCH BETWEEN PRODUCTION AND DEVELOPMENT
-export const IS_PRODUCTION = false; // Set to true for production
+export const IS_PRODUCTION = false;
 
 const isDev = import.meta.env.MODE === 'development';
 
 export const API_BASE_URL = IS_PRODUCTION
-  ? 'https://api2.regalchoice.in/api'
+
   : 'http://localhost:5001/api';
 
 export const FALLBACK_URLS = {
   localhost: 'http://localhost:5001/api',
   network: 'http://192.168.1.4:5001/api',
-  production: 'https://api2.regalchoice.in/api'
+
 };
 
 export const DEBUG_MODE = isDev;
@@ -18,7 +18,7 @@ export const DEBUG_MODE = isDev;
 
 // Razorpay Configuration
 export const RAZORPAY_CONFIG = {
-  key_id: IS_PRODUCTION ? import.meta.env.VITE_RAZORPAY_KEY_ID || 'rzp_live_bXhIBgeiAxqpNZ' : 'rzp_test_C5FbUMSpwbMgPz',
+  key_id: IS_PRODUCTION ? import.meta.env.VITE_RAZORPAY_KEY_ID,
   currency: 'INR',
   name: '',
   description: 'Food Order Payment',
@@ -30,13 +30,13 @@ export const RAZORPAY_CONFIG = {
 // Google Maps Configuration
 // For production, you need to set VITE_GOOGLE_MAPS_API_KEY in your deployment environment
 // The fallback key may have domain restrictions and won't work in production
-export const GOOGLE_MAPS_API_KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY || 'AIzaSyAoEwoe2tDPBdWj2jPjvPEImOU0fGBo180';
-export const GOOGLE_MAPS_MAP_ID = import.meta.env.VITE_GOOGLE_MAPS_MAP_ID || 'DEMO_MAP_ID';
+export const GOOGLE_MAPS_API_KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
+export const GOOGLE_MAPS_MAP_ID = import.meta.env.VITE_GOOGLE_MAPS_MAP_ID;
 
 // App Configuration
 export const APP_NAME = 'FoodApp';
 export const DEFAULT_LOCATION = {
-  lat: 22.7196, // Default: Indore
+  lat: 22.7196, 
   lng: 75.8577,
 };
 
@@ -54,7 +54,6 @@ export const API_TIMEOUT = 10000; // 10 seconds
 export const API_RETRY_ATTEMPTS = 3;
 
 export const SOCKET_URL = IS_PRODUCTION
-  ? 'https://api2.regalchoice.in'
   : 'http://localhost:5001';
 
 // For restaurant open/close toggle:
