@@ -1,0 +1,10 @@
+html {
+    zoom: 0.8;
+}
+
+/* Keep mobile at normal scale so it doesn't become too tiny to tap */
+@media (max-width: 768px) {
+    html {
+        zoom: 1;
+    }
+}

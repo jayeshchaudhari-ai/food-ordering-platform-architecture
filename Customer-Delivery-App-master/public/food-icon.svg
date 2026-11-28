@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#FF6B35" stroke="#333" stroke-width="1">
+  <!-- Plate -->
+  <circle cx="12" cy="12" r="8" fill="#F8F9FA" stroke="#333" stroke-width="1"/>
+  <circle cx="12" cy="12" r="6" fill="#E9ECEF" stroke="#333" stroke-width="0.5"/>
+  
+  <!-- Fork -->
+  <rect x="6" y="6" width="1" height="12" fill="#333"/>
+  <rect x="5.5" y="6" width="2" height="1" fill="#333"/>
+  <rect x="5.5" y="8" width="2" height="1" fill="#333"/>
+  <rect x="5.5" y="10" width="2" height="1" fill="#333"/>
+  
+  <!-- Knife -->
+  <rect x="17" y="6" width="1" height="12" fill="#333"/>
+  <polygon points="17,6 19,8 17,10" fill="#333"/>
+</svg> 
