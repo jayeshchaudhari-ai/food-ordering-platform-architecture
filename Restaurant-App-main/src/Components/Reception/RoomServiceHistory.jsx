@@ -86,7 +86,7 @@ const RoomServiceHistory = () => {
         </head>
         <body>
           <div class="header">
-            <h2>New Regal Palace</h2>
+            <h2></h2>
             <p>Room Service Bill</p>
           </div>
           <div class="info">
@@ -117,7 +117,7 @@ const RoomServiceHistory = () => {
             Total Amount: ₹${Number(order.totalAmount || order.orderAmount || order.OrderAmount || 0).toFixed(2)}
           </div>
           <div class="footer">
-            <p>Thank you for choosing New Regal Palace!</p>
+            <p>Thank you for choosing !</p>
             <p>Status: ${(order.paymentStatus === 'paid' || order.paymentStatus === 'completed') ? 'PAID' : 'UNPAID'}</p>
           </div>
           <script>

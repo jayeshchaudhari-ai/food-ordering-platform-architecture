@@ -296,7 +296,7 @@ const OTPLogin = () => {
               letterSpacing: '-1px',
               mb: 1
             }}>
-              New Regal Palace
+              
             </Typography>
             <Typography variant="body2" sx={{ color: '#666', fontWeight: 500 }}>
               {activeTab === 'login' ? 'Sign in to continue your delicious journey' : 'Create an account to start ordering'}

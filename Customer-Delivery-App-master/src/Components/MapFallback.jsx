@@ -16,7 +16,7 @@ import {
 
 const MapFallback = ({ 
   restaurantLocation, 
-  restaurantName = "New Regal Palace",
+  restaurantName = "",
   onLocationSelect,
   height = "400px"
 }) => {

@@ -694,7 +694,7 @@ const Orders = () => {
       </head>
       <body>
         <div class="kot-header">
-          <div class="restaurant-name">NEW REGAL PALACE</div>
+          <div class="restaurant-name"></div>
           <div class="kot-title">KITCHEN ORDER TICKET (KOT)</div>
           <div class="timestamp">Printed on: ${new Date().toLocaleString()}</div>
         </div>
@@ -1061,7 +1061,7 @@ const Orders = () => {
                   <Box sx={{ display: 'flex', flexDirection: { xs: 'column', md: 'row' }, gap: 0 }}>
                     {/* Section 1: Header */}
                     <Box sx={{ flex: 1, minWidth: 0, pr: { md: 2 }, pb: { xs: 2, md: 0 } }}>
-                      <Typography variant="h6" sx={{ fontWeight: 700, color: '#222', mb: 0.5 }}>{'New Regal Palace'}</Typography>
+                      <Typography variant="h6" sx={{ fontWeight: 700, color: '#222', mb: 0.5 }}>{''}</Typography>
                       <Stack direction="row" spacing={1} alignItems="center" sx={{ mb: 0.5 }}>
                         <Chip label={`ID: ${item._id ? `ORD${item._id.slice(-5).toUpperCase()}` : 'Unknown'}`} size="small" sx={{ fontWeight: 700, bgcolor: '#e3f7ff', color: '#1976d2' }} />
                         {/* Status Chip */}

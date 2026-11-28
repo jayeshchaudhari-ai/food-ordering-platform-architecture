@@ -133,7 +133,7 @@ const Login = () => {
             <Lock sx={{ fontSize: 32, color: 'white' }} />
           </Box>
           <Typography variant="h5" color="primary.main" sx={{ fontWeight: 800, letterSpacing: 0.5, mb: 0.5 }}>
-            NEW REGAL PALACE
+            
           </Typography>
           <Typography component="h1" variant="h6" color="text.primary" sx={{ fontWeight: 600 }}>
             Restaurant Portal

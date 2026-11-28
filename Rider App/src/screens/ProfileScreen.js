@@ -276,7 +276,7 @@ const ProfileScreen = ({ navigation }) => {
 
             <View style={styles.footer}>
                 <Text style={styles.footerText}>Version 1.0.0</Text>
-                <Text style={styles.footerText}>© 2025 New Regal Palace</Text>
+                <Text style={styles.footerText}>© 2025 </Text>
             </View>
         </ScrollView>
     );

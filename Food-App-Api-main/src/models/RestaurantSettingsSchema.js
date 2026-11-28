@@ -44,7 +44,7 @@ const MessagesSchema = new mongoose.Schema({
 
 const RestaurantSettingsSchema = new mongoose.Schema({
   // Basic Information
-  name: { type: String, required: [true, 'Restaurant name is required'], trim: true, default: 'New Regal Palace' },
+  name: { type: String, required: [true, 'Restaurant name is required'], trim: true, default: '' },
 
   // Status and Availability
   isOpen: { type: Boolean, default: true },

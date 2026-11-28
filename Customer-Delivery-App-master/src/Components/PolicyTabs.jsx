@@ -13,7 +13,7 @@ const PrivacyPolicyContent = () => (
   <Box sx={{ p: 4 }}>
     <Typography variant="h5" gutterBottom>Privacy Policy</Typography>
     <Typography>
-      This Privacy Policy describes how New Regal Palace collects, uses, shares, and protects your personal data through our app and website <Link href="https://www.regalchoice.in" target="_blank">regalchoice.in</Link>.
+      This Privacy Policy describes how  collects, uses, shares, and protects your personal data through our app and website <Link href="https://www.regalchoice.in" target="_blank">regalchoice.in</Link>.
     </Typography>
     <Section title="1. Information We Collect">
       <List>
@@ -66,7 +66,7 @@ const TermsContent = () => (
       <Typography>Fraudulent or repeated misuse may result in legal action under applicable Indian cyber and consumer laws.</Typography>
     </Section>
     <Section title="7. Intellectual Property">
-      <Typography>All content is the property of New Regal Palace. Unauthorized reproduction or use is strictly prohibited.</Typography>
+      <Typography>All content is the property of . Unauthorized reproduction or use is strictly prohibited.</Typography>
     </Section>
   </Box>
 );

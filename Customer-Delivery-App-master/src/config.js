@@ -20,7 +20,7 @@ export const DEBUG_MODE = isDev;
 export const RAZORPAY_CONFIG = {
   key_id: IS_PRODUCTION ? import.meta.env.VITE_RAZORPAY_KEY_ID || 'rzp_live_bXhIBgeiAxqpNZ' : 'rzp_test_C5FbUMSpwbMgPz',
   currency: 'INR',
-  name: 'New Regal Palace',
+  name: '',
   description: 'Food Order Payment',
   theme: {
     color: '#1976d2'

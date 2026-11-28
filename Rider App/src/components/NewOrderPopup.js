@@ -150,7 +150,7 @@ const NewOrderPopup = ({ visible, order, onAccept, onDecline }) => {
                                 <Ionicons name="restaurant" size={20} color="#ff9800" />
                                 <View style={styles.infoTextContainer}>
                                     <Text style={styles.infoLabel}>Restaurant</Text>
-                                    <Text style={styles.infoValue}>{order?.restaurantName || 'New Regal Palace'}</Text>
+                                    <Text style={styles.infoValue}>{order?.restaurantName || ''}</Text>
                                 </View>
                             </View>
 

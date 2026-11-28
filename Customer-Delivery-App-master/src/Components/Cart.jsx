@@ -531,7 +531,7 @@ const Cart = () => {
                 color: '#666',
                 fontWeight: 500
               }}>
-                New Regal Palace
+                
               </Typography>
             </Box>
           </Box>

@@ -459,7 +459,7 @@ let updatestatus = async (req, res) => {
                                 paymentMethod: updatedOrder.paymentMethod,
                                 specialInstructions: updatedOrder.specialInstructions,
                                 status: 'ready',
-                                restaurantName: 'New Regal Palace',
+                                restaurantName: '',
                                 shortAddress: updatedOrder.deliveryAddress?.fullAddress || 'Delivery Address',
                                 estimatedPayout: updatedOrder.totalAmount,
                                 timestamp: new Date().toISOString()
@@ -655,7 +655,7 @@ let assignOrderToRider = async (req, res) => {
                     data: {
                         ...notificationData,
                         orderId: updatedOrder._id.toString(),
-                        restaurantName: 'New Regal Palace',
+                        restaurantName: '',
                         shortAddress: updatedOrder.deliveryAddress?.fullAddress || 'Delivery Address',
                         estimatedPayout: updatedOrder.totalAmount,
                         timestamp: new Date().toISOString()
@@ -770,7 +770,7 @@ let notifyRidersForOrder = async (req, res) => {
                         data: {
                             ...notificationData,
                             orderId: order._id.toString(),
-                            restaurantName: 'New Regal Palace',
+                            restaurantName: '',
                             shortAddress: order.deliveryAddress?.fullAddress || 'Delivery Address',
                             estimatedPayout: order.totalAmount,
                             timestamp: new Date().toISOString()

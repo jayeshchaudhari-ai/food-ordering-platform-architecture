@@ -40,7 +40,7 @@ const LoginScreen = ({ navigation }) => {
                     <View style={styles.logoContainer}>
                         <FontAwesome6 name="motorcycle" size={50} color="#007AFF" />
                     </View>
-                    <Text style={styles.restaurantName}>New Regal Palace</Text>
+                    <Text style={styles.restaurantName}></Text>
                     <Text style={styles.title}>Rider Login</Text>
                     <Text style={styles.subtitle}>Sign in to start delivering</Text>
                 </View>

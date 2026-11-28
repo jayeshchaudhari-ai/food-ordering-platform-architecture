@@ -17,8 +17,8 @@ import {
 
 const RestaurantLocationConfig = ({ 
   onLocationChange, 
-  currentLocation = { lat: 21.0071508, lng: 75.5636067 }, // New Regal Palace, Jalgaon
-  restaurantName = "New Regal Palace"
+  currentLocation = { lat: 21.0071508, lng: 75.5636067 }, // , Jalgaon
+  restaurantName = ""
 }) => {
   const [location, setLocation] = useState(currentLocation);
   const [restaurantNameInput, setRestaurantNameInput] = useState(restaurantName);
@@ -67,7 +67,7 @@ const RestaurantLocationConfig = ({
     {
       name: 'Mumbai (Current)',
       location: { lat: 19.0760, lng: 72.8777 },
-      description: 'New Regal Palace, Mumbai'
+      description: ', Mumbai'
     },
     {
       name: 'Jalgaon',

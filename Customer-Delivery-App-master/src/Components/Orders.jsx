@@ -593,7 +593,7 @@ const Orders = () => {
       </head>
       <body>
         <div class="receipt-header">
-          <div class="restaurant-name">NEW REGAL PALACE</div>
+          <div class="restaurant-name"></div>
           <div class="receipt-title">CUSTOMER RECEIPT</div>
           <div class="receipt-subtitle">Thank you for your order!</div>
           <div style="font-size: 12px; color: #666; margin-top: 5px;">
@@ -703,7 +703,7 @@ const Orders = () => {
         </div>
 
         <div class="footer">
-          <h3>Thank you for choosing New Regal Palace!</h3>
+          <h3>Thank you for choosing !</h3>
           <p>We hope you enjoy your meal. For any queries, please contact us.</p>
           <p><strong>Contact:</strong> +91-1234567890 | <strong>Email:</strong> support@newregalpalace.com</p>
           <p style="font-size: 12px; margin-top: 15px;">

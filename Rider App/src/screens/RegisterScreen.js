@@ -49,7 +49,7 @@ const RegisterScreen = ({ navigation }) => {
                     <View style={styles.logoContainer}>
                         <FontAwesome6 name="motorcycle" size={50} color="#28a745" />
                     </View>
-                    <Text style={styles.restaurantName}>New Regal Palace</Text>
+                    <Text style={styles.restaurantName}></Text>
                     <Text style={styles.title}>Rider Registration</Text>
                     <Text style={styles.subtitle}>Join our delivery team</Text>
                 </View>

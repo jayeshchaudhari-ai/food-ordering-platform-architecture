@@ -136,7 +136,7 @@ export const startBackgroundLocationTracking = async () => {
             timeInterval: 30000, // Update every 30 seconds
             distanceInterval: 50, // Update every 50 meters
             foregroundService: {
-                notificationTitle: 'New Regal Palace Rider',
+                notificationTitle: ' Rider',
                 notificationBody: 'Tracking your location for order deliveries',
                 notificationColor: '#007AFF',
             },

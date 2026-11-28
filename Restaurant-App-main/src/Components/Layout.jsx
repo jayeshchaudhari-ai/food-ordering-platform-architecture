@@ -204,7 +204,7 @@ export default function Layout({ children }) {
                             gap: 1
                         }}
                     >
-                        New Regal Palace <Typography component="span" variant="caption" sx={{ bgcolor: '#e3f2fd', color: '#1976d2', px: 1, py: 0.5, borderRadius: 1, fontWeight: 700, WebkitTextFillColor: 'initial' }}>ADMIN</Typography>
+                         <Typography component="span" variant="caption" sx={{ bgcolor: '#e3f2fd', color: '#1976d2', px: 1, py: 0.5, borderRadius: 1, fontWeight: 700, WebkitTextFillColor: 'initial' }}>ADMIN</Typography>
                     </Typography>
 
                     <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>

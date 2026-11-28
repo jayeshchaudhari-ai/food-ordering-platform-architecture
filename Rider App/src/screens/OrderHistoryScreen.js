@@ -79,7 +79,7 @@ const OrderHistoryScreen = ({ navigation }) => {
                             <Ionicons name="restaurant" size={16} color="#007AFF" />
                         </View>
                         <Text style={styles.restaurantName} numberOfLines={1}>
-                            {item.restaurantName || 'New Regal Palace'}
+                            {item.restaurantName || ''}
                         </Text>
                     </View>
                     <Text style={styles.amount}>₹{item.totalAmount}</Text>

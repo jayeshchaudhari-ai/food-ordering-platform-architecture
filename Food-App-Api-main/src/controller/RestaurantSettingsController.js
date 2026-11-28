@@ -467,7 +467,7 @@ export const resetSettings = async (req, res) => {
     });
 
     // Reset to defaults
-    currentSettings.name = 'New Regal Palace';
+    currentSettings.name = '';
     currentSettings.isOpen = true;
     currentSettings.deliveryRadius = 10;
     currentSettings.updatedBy = adminId;

@@ -11,7 +11,7 @@ import imgFamilyDining from '../assets/event_family_dining.png';
 
 const Events = () => {
   const handleCall = () => window.open(`tel:+919890248752`);
-  const handleWhatsApp = () => window.open(`https://wa.me/919657221322?text=Hi, I would like to host an event at New Regal Palace.`);
+  const handleWhatsApp = () => window.open(`https://wa.me/919657221322?text=Hi, I would like to host an event at .`);
 
   return (
     <Box sx={{ pb: 12, bgcolor: '#fafafa', minHeight: '100vh' }}>
@@ -65,7 +65,7 @@ const Events = () => {
             fontSize: { xs: '1.1rem', md: '1.4rem' },
             textShadow: '0px 2px 4px rgba(0,0,0,0.5)'
           }}>
-            We are meticulously crafting an unforgettable experience. Prepare to be amazed at New Regal Palace.
+            We are meticulously crafting an unforgettable experience. Prepare to be amazed at .
           </Typography>
         </Container>
       </Box>

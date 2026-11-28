@@ -134,7 +134,7 @@ export const notifyAvailableRiders = async (order, io) => {
             to: rider.pushNotificationToken,
             sound: 'default',
             title: 'New Order Available! 🍔',
-            body: `New order from New Regal Palace ($${notification.orderDetails.totalAmount}) - ${notification.orderDetails.shortAddress}`,
+            body: `New order from  ($${notification.orderDetails.totalAmount}) - ${notification.orderDetails.shortAddress}`,
             data: {
               orderId: order._id,
               notificationId: notification._id,

@@ -56,7 +56,7 @@ const Login = () => {
           <b>Welcome To</b>
         </Typography>
         <Typography variant="h6" color="primary" sx={{ mb: 3, textAlign: 'center', fontWeight: 700 }}>
-          <b>New Regal Palace</b>
+          <b></b>
         </Typography>
         <Typography variant="h6" color="success" sx={{ mb: 3, textAlign: 'center', fontWeight: 700 }}>
           <b>LOGIN TO EXPLORE</b>

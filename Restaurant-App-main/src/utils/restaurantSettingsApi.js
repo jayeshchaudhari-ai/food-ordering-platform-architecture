@@ -136,7 +136,7 @@ export const adminRestaurantSettingsApi = {
 export const settingsUtils = {
   // Get default settings structure
   getDefaultSettings: () => ({
-    name: 'New Regal Palace',
+    name: '',
     description: 'Feel The Regal Touch!',
     isOpen: true,
     isMaintenance: false,
@@ -192,7 +192,7 @@ export const settingsUtils = {
     if (!apiData) return settingsUtils.getDefaultSettings();
 
     return {
-      name: apiData.name || 'New Regal Palace',
+      name: apiData.name || '',
       description: apiData.description || 'Feel The Regal Touch!',
       isOpen: apiData.isOpen ?? true,
       isMaintenance: apiData.isMaintenance ?? false,

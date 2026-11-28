@@ -7,7 +7,7 @@ const DEFAULT_RESTAURANT_LOCATION = {
 };
 
 // Default restaurant name
-const DEFAULT_RESTAURANT_NAME = "New Regal Palace";
+const DEFAULT_RESTAURANT_NAME = "";
 
 // Default restaurant address
 const DEFAULT_RESTAURANT_ADDRESS = {

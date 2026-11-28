@@ -36,7 +36,7 @@ const UnifiedQR = () => {
         }}
       >
         <Typography variant="h3" sx={{ mb: 2, fontWeight: 'bold' }}>
-          New Regal Palace
+          
         </Typography>
         <Typography variant="h6" sx={{ mb: 4 }}>
           Scan to Order Food from your Room

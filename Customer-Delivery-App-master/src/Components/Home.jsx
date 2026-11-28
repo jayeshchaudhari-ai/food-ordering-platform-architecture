@@ -71,7 +71,7 @@ const Home = () => {
   const [addressesLoading, setAddressesLoading] = useState(false);
 
   // Restaurant name - you can make this configurable
-  const restaurantName = "New Regal Palace";
+  const restaurantName = "";
   const restaurantTagline = "Feel The Regal Touch!";
 
   // Update slider state to use banners

@@ -1,4 +1,4 @@
-// Service Worker for New Regal Palace Food Delivery App
+// Service Worker for  Food Delivery App
 // This service worker handles browser notifications and background sync
 
 const CACHE_VERSION = 'v4'; // Increment this to force cache refresh
@@ -159,7 +159,7 @@ self.addEventListener('push', (event) => {
   console.log('📨 Push event received:', event);
 
   let notificationData = {
-    title: 'New Regal Palace',
+    title: '',
     body: 'You have a new order update!',
     icon: '/food-icon.svg',
     badge: '/food-icon.svg',

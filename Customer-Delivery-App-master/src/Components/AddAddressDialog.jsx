@@ -229,7 +229,7 @@ const AddAddressDialog = ({ open, onClose, onAddressSaved, initialAddress = null
                             height="300px"
                             allowLocationSelection={true}
                             restaurantLocation={{ lat: 21.0071508, lng: 75.5636067 }} // Default center
-                            restaurantName="New Regal Palace"
+                            restaurantName=""
                             showRestaurantMarker={true}
                             initialLocation={initialAddress?.coordinates}
                             deliveryRadius={5} // 5km radius

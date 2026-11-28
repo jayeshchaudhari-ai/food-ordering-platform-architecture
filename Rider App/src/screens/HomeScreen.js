@@ -102,7 +102,7 @@ const HomeScreen = ({ navigation }) => {
             paymentMethod: data.paymentMethod,
             specialInstructions: data.specialInstructions,
             status: data.status,
-            restaurantName: data.restaurantName || 'New Regal Palace',
+            restaurantName: data.restaurantName || '',
             shortAddress: data.shortAddress || 'Delivery Address',
             estimatedPayout: data.estimatedPayout || data.totalAmount,
             timestamp: data.timestamp || new Date()
@@ -201,7 +201,7 @@ const HomeScreen = ({ navigation }) => {
                     paymentMethod: orderData.paymentMethod,
                     specialInstructions: orderData.specialInstructions,
                     status: orderData.status,
-                    restaurantName: 'New Regal Palace',
+                    restaurantName: '',
                     shortAddress: orderData.deliveryAddress?.fullAddress || 'Delivery Address',
                     estimatedPayout: orderData.totalAmount,
                     timestamp: orderData.timestamp
@@ -473,7 +473,7 @@ const HomeScreen = ({ navigation }) => {
                 <View style={styles.orderHeader}>
                     <View style={styles.restaurantInfo}>
                         <Ionicons name="restaurant" size={20} color="#ff9800" />
-                        <Text style={styles.restaurantName}>{item.restaurantName || 'New Regal Palace'}</Text>
+                        <Text style={styles.restaurantName}>{item.restaurantName || ''}</Text>
                     </View>
                     {isActive && statusBadge && (
                         <View style={[styles.statusBadge, { backgroundColor: statusBadge.color }]}>
@@ -518,7 +518,7 @@ const HomeScreen = ({ navigation }) => {
                 <View style={styles.headerLeft}>
                     <Ionicons name="bicycle" size={28} color="#007AFF" />
                     <View>
-                        <Text style={styles.headerTitle}>New Regal Palace   </Text>
+                        <Text style={styles.headerTitle}>   </Text>
                         <Text style={styles.headerSubtitle}>Welcome, {rider?.name}!</Text>
                     </View>
                 </View>

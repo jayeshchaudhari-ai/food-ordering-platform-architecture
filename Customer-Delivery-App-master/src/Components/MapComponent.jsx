@@ -18,7 +18,7 @@ import { loadGoogleMaps, isGoogleMapsLoaded } from '../utils/googleMapsLoader';
 
 const MapComponent = ({
   onLocationSelect,
-  initialLocation = { lat: 21.0071508, lng: 75.5636067 }, // New Regal Palace, Jalgaon
+  initialLocation = { lat: 21.0071508, lng: 75.5636067 }, // , Jalgaon
   height = "400px",
   showLocationButton = true,
   allowLocationSelection = true,
